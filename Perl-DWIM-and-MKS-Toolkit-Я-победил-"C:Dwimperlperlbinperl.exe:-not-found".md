@@ -25,19 +25,13 @@
 
 `не убивая путь к cmd!!`
 
-> `set MKS_TK_PATH_BACK=`
-
-> `set NUTCROOT=`
-
-> `set ROOTDIR=`
-
-> `set SHELL=`
-
-> `set TERM=`
-
-> `set TERMCAP=`
-
-> `set TERMINFO=`
+> `set MKS_TK_PATH_BACK=`  
+> `set NUTCROOT=`  
+> `set ROOTDIR=`  
+> `set SHELL=`  
+> `set TERM=`  
+> `set TERMCAP=`  
+> `set TERMINFO=`  
 
 `C:\Program Files (x86)\MKS Toolkit\mksnt;C:\PROGRA~2\MKSTOO~1\bin64;C:\PROGRA~2\MKSTOO~1\bin;C:\PROGRA~2\MKSTOO~1\bin\X11;C:\PROGRA~2\MKSTOO~1\mksnt;`
 
