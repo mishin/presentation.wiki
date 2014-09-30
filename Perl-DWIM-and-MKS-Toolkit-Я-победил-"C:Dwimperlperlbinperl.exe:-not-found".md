@@ -23,7 +23,7 @@
 `ставим свой путь`
 `set PATH=C:\Dwimperl\perl\bin;C:/Dwimperl/perl/site/bin;C:/Dwimperl/c/bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;`
 
-`не убивая путь к cmd!!`
+### `не убивая путь к cmd!!`
 
 > `set MKS_TK_PATH_BACK=`  
 > `set NUTCROOT=`  
