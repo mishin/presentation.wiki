@@ -178,3 +178,5 @@ my $observer2 = Observer2->new->register($subject);
 
 $subject->notify_observers('test');
 ````
+
+http://blog.meihao.us/tech/2015/06/30/observer-pattern-in-perl.html
