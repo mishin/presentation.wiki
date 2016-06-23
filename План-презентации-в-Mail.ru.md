@@ -180,3 +180,4 @@ $subject->notify_observers('test');
 ````
 
 http://blog.meihao.us/tech/2015/06/30/observer-pattern-in-perl.html
+https://github.com/ynonp/perl-design-patterns/blob/master/observer/demo1.pl
