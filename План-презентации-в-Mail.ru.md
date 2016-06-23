@@ -121,3 +121,60 @@ class CurrentConditionsDisplay implements Observer {
 ````
 
 https://github.com/markmontymark/patterns/tree/master/perl6/lib/Patterns/Behavioral/Observer
+
+````perl
+use Std;    #for signature and postfix deref
+
+package Observable {
+    use Moose;
+    use Std;
+
+    has 'observers' => ( is => 'rw', default => sub { [] } );
+
+    #TODO: this can be delegated
+    sub register_observer($self, $observer) {
+        push $self->observers->@*, $observer;
+    }
+
+    sub notify_observers($self, @rest) {
+        $_->notify(@rest) for $self->observers->@*;
+    }
+}
+
+package Observer1 {
+    use Moose;
+    use Std;
+
+    sub register($self, $observable) {
+        $observable->register_observer($self);
+    }
+
+    sub notify {
+        my $self    = shift;
+        my $message = shift;
+        say $message;
+    }
+}
+
+package Observer2 {
+    use Moose;
+    use Std;
+
+    sub register($self, $observable) {
+        $observable->register_observer($self);
+    }
+
+    sub notify {
+        my $self    = shift;
+        my $message = shift;
+        say $message;
+    }
+}
+
+my $subject = Observable->new();
+
+my $observer1 = Observer1->new->register($subject);
+my $observer2 = Observer2->new->register($subject);
+
+$subject->notify_observers('test');
+````
