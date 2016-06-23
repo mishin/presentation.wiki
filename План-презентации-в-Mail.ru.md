@@ -119,3 +119,5 @@ class CurrentConditionsDisplay implements Observer {
     }
 }
 ````
+
+https://github.com/markmontymark/patterns/tree/master/perl6/lib/Patterns/Behavioral/Observer
