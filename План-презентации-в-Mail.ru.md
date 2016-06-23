@@ -1,4 +1,4 @@
-Использование Eclipse в качестве редактора Perl.
+### Использование Eclipse в качестве редактора Perl.
 Плагины
  * [Bracketeer: the ultimate bracket plugin](https://mcuoneclipse.com/2012/06/10/bracketeer-the-ultimate-bracket-plugin/) - подсветка скобок, CTRL+SHIFT+P - прыжок на соседнюю скобку (в vim режиме, конечно, %)
  * [Vrapper (Vim)](https://marketplace.eclipse.org/content/vrapper-vim) - Эмуляция Vim, CTRL+SHIFT+I (переключение в этот режим)
@@ -15,7 +15,7 @@
 * Настройка элементов меню
 * Мои любимые клавиатурные комбинации
 
-Реализация паттерна «Наблюдатель» на Moose.
+### Реализация паттерна «Наблюдатель» на Moose.
 * Мэтт Вайсфельд "Объектно-ориентированное мышление". (фото книжки)
 * Введение в UML
 * Классы - чертеж объекта
