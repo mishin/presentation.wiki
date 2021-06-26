@@ -39,6 +39,7 @@ Dockerfile - это обычный конфигурационный файл, о
   (именуемый как Dockerfile), и создаст из него соответствующий образ (Image), который был описан.
 
 например, если взять такой докер файл 
+```
 cat docker-compose.yml 
 
 version: '3'
@@ -58,9 +59,11 @@ services:
       KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
     depends_on:
       - zookeeper
-
+```
 и сказать
+```
   docker-compose up -d
+```
   то поднимутся образы кафки и зукипера
 
 
@@ -102,13 +105,14 @@ ConcurrentHashMap - не блокирует на чтение и
  https://codonaft.com/алгоритмы-и-структуры-данных-простыми-словами/?utm_source=youtube&utm_medium=description&utm_campaign=social
  
  Какие есть еще структуры данных?
+```
  1. Array
  2. Linked List
  3. Hash table
  4. Stack
  5. Queue
  6. Set
- 
+ ```
  
  https://www.java67.com/2013/08/ata-structures-in-java-programming-array-linked-list-map-set-stack-queue.html
  https://hackernoon.com/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0
@@ -134,7 +138,7 @@ Immutable class - это класс,который после создания �
 для многопоточного программирования - с ним не будет проблем с доступом к этому классу всех потоков.
 
 С чем работали из java.util.concurrent?
-
+```
 ConcurrentHashMap
 CopyOnWriteArrayList
 BlockingQueue
@@ -150,7 +154,7 @@ ForkJoinPool
 ForkJoinTask
 ReentrantLock
 AtomicBoolean, AtomicInteger, AtomicLong
-
+```
 https://habr.com/ru/company/luxoft/blog/157273/
 
 
@@ -185,12 +189,12 @@ https://tproger.ru/articles/spring-modules-overview/
   Их можно регистрировать, получать в качестве зависимостей, проксировать, мокать
   
 Какие варианты работы с БД при использовании спринга?
-
+```
 Spring Data JPA
 spring-jdbc
 Jooq
 MyBatis
-
+```
 Что такое хеш-функция?
 
 это функции, предназначенные для «сжатия» произвольного сообщения или набора данных, записанных, как правило, в двоичном алфавите, в некоторую битовую комбинацию фиксированной длины, называемую сверткой.
