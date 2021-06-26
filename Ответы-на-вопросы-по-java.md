@@ -1,4 +1,4 @@
-https://docs.google.com/forms/d/e/1FAIpQLSdRaLn-lpyxwwvcBEX1DT14GtHKgCvDM4QDZdxuPogUQkOQSA/viewform
+
 
 Чем SQL базы отличаются от NoSQL?
 SQL базы представляют из себя таблицы с индексами и реляционные отношения
